@@ -1,4 +1,4 @@
-PANDOLFO INVEST WEB 0.7.4 — simulação exclusivamente virtual.
+PANDOLFO INVEST WEB 0.7.5 — simulação exclusivamente virtual.
 Exporte backup antes de atualizar. Publique todos os arquivos na raiz do mesmo GitHub Pages. Reabra o PWA. A migração adiciona EPSILON com €100 sem reiniciar os demais agentes.
 Configurações > EPSILON: selecione ativo, faixa manual ou automática, alvo percentual, capital e repetição. Manual e híbrido exigem faixa válida. Automático usa os 20% inferiores da amplitude das últimas 24h, atualizados por dia UTC quando sem posição. Stop obrigatório até 1%, limites originais mantidos. Minutos 0 desativa saída por tempo. Após venda, exige sair e retornar à faixa e intervalo mínimo de 60 segundos. Não opera com tela suspensa.
 Modo Adaptativo: selecione e salve em Configurações > EPSILON. Inicializa na cotação válida, reajusta em altas e quedas moderadas por gatilho e intervalo mínimo em segundos; faixa abaixo da referência. Queda acentuada bloqueia entradas até recuperação. Não altera alvo de posição aberta. Histórico dos últimos 100 reajustes, consulta dos 10 últimos em detalhes. Não há confirmação por múltiplas amostras nesta versão.
